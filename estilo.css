@@ -73,3 +73,4 @@ h1{font-size:clamp(35px,10.65vw,59px)}.etiqueta{font-size:11px;letter-spacing:1.
 th,td{padding:9px 4px;font-size:14px}.serv{margin-top:28px}article+article{margin-top:29px}
 summary{font-size:17px}#contacto .acciones{align-items:start;flex-direction:column}.correo{gap:9px}
 }
+.salto{position:absolute;left:12px;top:-100px;padding:10px 16px;background:white;z-index:5}.salto:focus{top:12px}
