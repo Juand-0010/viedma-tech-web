@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Viedma Tech | Desarrollo de software y automatización en Colombia</title>
+<meta name="description" content="Creamos herramientas para reducir la digitación, revisar archivos de Excel y generar reportes. Prueba una demo de gestión vehicular con datos ficticios.">
+<meta property="og:title" content="Viedma Tech · Software a la medida">
+<meta property="og:description" content="¿Tu equipo pasa horas revisando filas de Excel? Prueba nuestra demo interactiva.">
+<meta property="og:image" content="https://juand-0010.github.io/viedma-tech-web/portada.png">
+<meta property="og:url" content="https://juand-0010.github.io/viedma-tech-web/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#111329">
+<link rel="icon" href="marca.svg">
+<link rel="stylesheet" href="estilo.css">
+<script src="sitio.js" defer></script>
+</head>
+<body>
+<header id="inicio"><nav class="ancho" aria-label="Principal">
+<a class="logo" href="#inicio"><img src="marca.svg" width="38" height="38" alt="">Viedma Tech</a>
+<div class="links"><a href="#servicios">Servicios</a><a href="#demo">Demo</a><a href="#preguntas">Preguntas</a></div>
+<a class="contacto" href="#contacto">Hablemos <span>↗</span></a></nav></header>
+<main>
+<section class="hero"><div class="ancho entrada">
+<div class="titular"><p class="etiqueta">Desarrollo de software · Colombia</p>
+<h1>Automatizamos<br>el trabajo que<br><em>repites en Excel.</em></h1>
+<p class="bajada">Creamos aplicaciones para que tu equipo pueda revisar cientos de filas, detectar errores y generar reportes sin copiar y pegar entre archivos.</p>
+<div class="acciones"><a class="boton" href="#contacto">Cuéntanos tu proceso <span>↗</span></a><a class="texto" href="#demo">Probar demo <span>↓</span></a></div>
+</div>
+<img class="arte" src="flujo.svg" width="630" height="566" alt="Ilustración de tres capas de trabajo que convierten una hoja de cálculo en un reporte revisado.">
+</div></section>
+<section id="demo" class="ancho bloque">
+<div class="intro"><div><p class="etiqueta">Demo interactiva</p><h2>De una lista de placas<br>a un reporte claro.</h2></div>
+<p>Prueba cómo se vería el trabajo de una gestoría de tránsito. Esta simulación usa seis registros ficticios. No consulta el RUNT ni requiere datos personales.</p></div>
+<div class="demo">
+<div class="panel"><small>Viedma Tech / Vehículos</small><h3>Revisión de registros</h3><div id="contador" aria-live="polite">0 de 6 procesados</div><progress id="barra" value="0" max="6">0</progress>
+<p id="aviso">El lote ya está listo. Inicia la demo para ver el resultado de cada fila.</p>
+<button id="ejecutar" class="boton" type="button">Iniciar demo <span>→</span></button>
+<button id="descargar" type="button" hidden>Descargar ejemplo CSV ↓</button>
+</div>
+<div class="datos"><div class="archivo"><strong>vehículos_ejemplo.xlsx</strong><small>Simulación</small></div>
+<table><thead><tr><th>Placa</th><th>Tipo</th><th>Estado</th></tr></thead><tbody id="filas"></tbody></table>
+<noscript>Activa JavaScript para ejecutar esta demo.</noscript></div></div>
+<p class="nota">Prototipo independiente para Windows en fase piloto. Sin afiliación al RUNT. La demo ilustra el flujo y no certifica la propiedad de un vehículo.</p>
+</section>
+<section class="claro" id="servicios"><div class="ancho bloque"><p class="etiqueta">Servicios</p><h2>¿Qué tarea te quita más tiempo?</h2>
+<div class="serv"><article><b>01 / Excel</b><h3>Consolidar archivos</h3><p>Unimos hojas de distintas áreas, estandarizamos las columnas y marcamos los datos que faltan antes del cierre.</p></article>
+<article><b>02 / Aplicaciones</b><h3>Registrar solicitudes</h3><p>Construimos herramientas a la medida para asignar responsables, consultar el estado de cada caso y conservar su historial.</p></article>
+<article><b>03 / Reportes</b><h3>Preparar informes</h3><p>Convertimos tus reglas de negocio en reportes que separan los casos resueltos de los que necesitan revisión.</p></article></div>
+</div></section>
+<section class="ancho bloque preguntas" id="preguntas"><div><p class="etiqueta">Antes de empezar</p><h2>Preguntas<br>frecuentes</h2></div>
+<div><details open><summary>¿Cómo se cotiza un proyecto?</summary><p>Primero revisamos contigo una tarea concreta y un ejemplo ficticio. Después te proponemos el alcance, el precio, los plazos y el soporte por escrito. Solicitar la demo no tiene costo.</p></details>
+<details><summary>¿Tengo que enviar mi base de datos?</summary><p>No. Para la primera conversación basta con describir la tarea, las herramientas que usas y cuántos registros procesas. Evita enviar cédulas, placas reales, claves o archivos de clientes.</p></details>
+<details><summary>¿Puedo comprar el consultor de vehículos?</summary><p>Por ahora puedes solicitar una demostración y participar en la evaluación del piloto. Antes de ofrecer licencias debemos validar los permisos de acceso a las fuentes y los resultados con casos autorizados.</p></details>
+<details><summary>¿Trabajan con empresas fuera del sector automotor?</summary><p>Sí. Si tu equipo repite un proceso en Excel o necesita una aplicación interna, podemos evaluar el caso de forma remota.</p></details></div></section>
+<section id="contacto"><div class="ancho bloque"><p class="etiqueta">Contacto</p><h2>¿Qué podemos automatizar<br>en tu negocio?</h2>
+<p>Elige el motivo de tu consulta. Se abrirá tu correo con un borrador que puedes editar antes de enviarlo.</p>
+<div class="acciones"><a class="boton" href="mailto:juanviedma9@gmail.com?subject=Proyecto%20de%20software%20%7C%20Viedma%20Tech&amp;body=Hola%2C%20quiero%20cotizar%20un%20proyecto.%0A%0ATarea%20que%20repetimos%3A%20%0AHerramientas%20actuales%3A%20%0AVolumen%20aproximado%20al%20mes%3A%20">Cotizar proyecto <span>↗</span></a>
+<a class="texto" href="mailto:juanviedma9@gmail.com?subject=Demo%20vehicular%20%7C%20Viedma%20Tech&amp;body=Hola%2C%20me%20interesa%20la%20demo%20vehicular%20con%20datos%20ficticios.%0A%0ATipo%20de%20negocio%3A%20%0ACantidad%20aproximada%20de%20registros%20al%20mes%3A%20%0AHorario%20preferido%3A%20">Solicitar demo vehicular <span>↗</span></a></div>
+<div class="correo"><a id="email" href="mailto:juanviedma9@gmail.com">juanviedma9@gmail.com</a><button type="button" id="copiar">Copiar correo</button></div>
+<details><summary>Privacidad y contacto</summary><p>Juan Diego García Viedma gestiona las solicitudes de Viedma Tech. Usamos tu correo y el mensaje para atender tu solicitud y hacer seguimiento a la propuesta. Puedes solicitar acceso, corrección o eliminación escribiendo al correo indicado. No envíes documentos de identidad ni datos de terceros. La demo se procesa en tu navegador y no guarda registros. El sitio no incorpora rastreadores publicitarios. GitHub Pages presta el alojamiento y puede registrar datos técnicos de la visita.</p></details>
+</div></section></main>
+<footer><div class="ancho"><a class="logo" href="#inicio"><img src="marca.svg" width="28" height="28" alt="">Viedma Tech</a><a href="#inicio">Volver arriba ↑</a></div></footer>
+</body></html>
