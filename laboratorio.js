@@ -69,16 +69,32 @@ function load(i,rows){
   }
   el('cruzar').disabled=!lists.every(Boolean)
 }
+const nombres=['Pedidos.xlsx','Clientes.xlsx']
+const ejemplos=[]
+for(const i of [0,1]){
+  el('cambiar'+i).onclick=()=>el('f'+i).click()
+  action('original'+i,async()=>{
+    save((await run({rows:ejemplos[i]})).bytes,nombres[i])
+  })
+}
 function example(){
   el('f0').value=el('f1').value=''
   load(0,[['Cliente','Pedido'],['C01','A-12'],['C02','A-13'],['C03','A-14'],['C04','A-15']])
   load(1,[['Código','Ciudad','Zona'],['C01','Cali','Sur'],['C02','Bogotá','Centro'],['C04','Pereira','Norte'],['C04','Medellín','Centro']])
+  for(const i of [0,1]){
+    ejemplos[i]=lists[i]
+    el('nombre'+i).textContent=nombres[i]
+    el('original'+i).hidden=false
+  }
   sx.textContent='Ejemplo listo. Cruza Cliente con Código para traer la ciudad de cada pedido.'
 }
 example()
 el('restablecer').onclick=example
 for(const i of [0,1])el('f'+i).onchange=async e=>{
   const file=e.target.files[0]
+  if(!file)return
+  el('nombre'+i).textContent=file.name
+  el('original'+i).hidden=true
   clear()
   lists[i]=null
   el('cruzar').disabled=true
@@ -86,6 +102,7 @@ for(const i of [0,1])el('f'+i).onchange=async e=>{
   if(i)el('valor').replaceChildren()
   if(!file || !/\.xlsx$/i.test(file.name)||file.size>2000000){sx.textContent='Selecciona un Excel .xlsx de hasta 2 MB.';return}
   sx.textContent='Leyendo la primera hoja…'
+  el('original'+(1-i)).disabled=true
   el('restablecer').disabled=true
   el('f'+(1-i)).disabled=true
   e.target.disabled=true
@@ -93,7 +110,7 @@ for(const i of [0,1])el('f'+i).onchange=async e=>{
     load(i,(await run({file})).rows)
     sx.textContent='Filas de datos por lista: '+lists.map(v=>v?v.length-1:'pendiente').join(' y ')+'.'
   }catch{sx.textContent='Revisa la primera hoja. Debe tener títulos y datos, hasta 5.000 filas, 60 columnas y 150.000 celdas. Usa un archivo sin contraseña.'}
-  finally{e.target.disabled=false;el('f'+(1-i)).disabled=false;el('restablecer').disabled=false}
+  finally{el('original'+(1-i)).disabled=false;e.target.disabled=false;el('f'+(1-i)).disabled=false;el('restablecer').disabled=false}
 }
 el('cruzar').onclick=()=>{
   const [a,b,v]=['k0','k1','valor'].map(id=>Number(el(id).value))

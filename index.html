@@ -14,9 +14,9 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#202427">
 <link rel="icon" href="marca.svg?v=grafito1">
-<link rel="stylesheet" href="estilo.css?v=laboratorio1">
+<link rel="stylesheet" href="estilo.css?v=ejemplos2">
 <script src="sitio.js" defer></script>
-<script src="laboratorio.js" defer></script>
+<script src="laboratorio.js?v=ejemplos2" defer></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -50,8 +50,8 @@
 <div class="opciones"><button type="button" aria-pressed="true" aria-controls="excel">Cruzar Excel</button><button type="button" aria-pressed="false" aria-controls="pdf">Unir PDF</button><button type="button" aria-pressed="false" aria-controls="extraccion">Bot en Python</button><button type="button" aria-pressed="false" aria-controls="vehiculos">Demo vehicular</button></div>
 <div id="excel" class="lab">
 <h3>Completa una lista con datos de otra</h3>
-<p>Prueba con pedidos y clientes ficticios o reemplaza las listas con tus archivos. Usamos la primera hoja y la primera fila como encabezado. Usa archivos .xlsx de hasta 2 MB, 5.000 filas de datos, 60 columnas y 150.000 celdas. El resultado incluye valores, sin fórmulas ni formato. Los datos se procesan en este navegador.</p>
-<div class="campos"><fieldset><legend>Lista que quieres completar</legend><label>Archivo .xlsx<input type="file" accept=".xlsx" id="f0"></label><label>Buscar cada valor de<select id="k0"></select></label></fieldset><fieldset><legend>Lista donde buscar</legend><label>Archivo .xlsx<input type="file" accept=".xlsx" id="f1"></label><label>Buscar en<select id="k1"></select></label><label>Traer esta columna<select id="valor"></select></label></fieldset></div>
+<p>Ya cargamos dos listas ficticias. Pulsa «Cruzar listas» para probarlas o reemplázalas con tus archivos. Usamos la primera hoja y la primera fila como encabezado. Usa archivos .xlsx de hasta 2 MB, 5.000 filas de datos, 60 columnas y 150.000 celdas. El resultado incluye valores, sin fórmulas ni formato. Los datos se procesan en este navegador.</p>
+<div class="campos"><fieldset><legend>Lista que quieres completar</legend><div class="fuente"><strong id="nombre0">Pedidos.xlsx</strong><button id="original0" type="button">Descargar ejemplo</button><button id="cambiar0" type="button">Cambiar archivo</button><input hidden type="file" accept=".xlsx" id="f0" aria-label="Reemplazar pedidos"></div><label>Buscar cada valor de<select id="k0"></select></label></fieldset><fieldset><legend>Lista donde buscar</legend><div class="fuente"><strong id="nombre1">Clientes.xlsx</strong><button id="original1" type="button">Descargar ejemplo</button><button id="cambiar1" type="button">Cambiar archivo</button><input hidden type="file" accept=".xlsx" id="f1" aria-label="Reemplazar clientes"></div><label>Buscar en<select id="k1"></select></label><label>Traer esta columna<select id="valor"></select></label></fieldset></div>
 <div class="acciones"><button class="boton" id="cruzar">Cruzar listas</button><button id="restablecer">Volver al ejemplo</button></div>
 <p role="status" id="estadoX"></p><div id="muestra"></div><button class="texto" id="bajarX" hidden>Descargar Excel</button>
 </div>

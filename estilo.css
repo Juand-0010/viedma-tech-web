@@ -114,5 +114,9 @@ footer a,.correo button{display:inline-flex;align-items:center;min-height:44px}
 #muestra{overflow:auto;margin-bottom:16px}
 #muestra td:last-child{width:auto}
 @media(max-width:700px){.campos{grid-template-columns:1fr}.opciones{display:grid;grid-template-columns:1fr 1fr;font-size:16px}.opciones button{padding:8px}.lab .acciones{gap:8px}}
+.fuente{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px;font-size:15px}
+.fuente strong{width:100%;overflow-wrap:anywhere;font-size:18px}
+.fuente button{padding:0}
+
 
 
