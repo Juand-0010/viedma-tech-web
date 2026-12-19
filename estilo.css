@@ -1,4 +1,14 @@
 /* Grafito, marfil y cobre. Manrope, escala de 4px. */
+.datos{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:24px 0}
+.datos a,#permiso a,.politica a,#preferencias{text-decoration:underline;color:var(--acento)}
+#preferencias{font:inherit;background:none;border:0;cursor:pointer;padding:6px 0}
+#permiso{position:fixed;z-index:1000;right:16px;bottom:16px;width:min(440px,100% - 32px);max-height:65dvh;overflow:auto;background:var(--marfil);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 8px 35px #0002;font:500 15px/1.5 Manrope,sans-serif}
+#permiso p{margin:9px 0 16px;font:inherit}
+#permiso div{display:flex;gap:12px}
+#permiso button{flex:1;padding:12px 4px;border:0;border-radius:9px;background:var(--ink);color:white;font:700 15px Manrope,sans-serif;cursor:pointer}
+.politica{width:min(730px,90%);margin:48px auto;overflow-wrap:anywhere}
+.politica h1{font-size:clamp(32px,5vw,52px);margin:32px 0}
+.politica h2{font-size:23px;margin:28px 0 8px}
 @font-face{font-family:Manrope;src:url(manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
 html{-webkit-font-smoothing:antialiased}
 *{box-sizing:border-box}

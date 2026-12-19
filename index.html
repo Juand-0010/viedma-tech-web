@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; worker-src 'self'; connect-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; worker-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; img-src 'self' https://www.google-analytics.com https://www.googletagmanager.com">
 <meta name="referrer" content="no-referrer">
 <title>Viedma Tech | Tu área de tecnología en Colombia</title>
 <meta name="description" content="Terceriza tu área de TI o contrata un proyecto puntual. Soporte, nube, gestión de accesos, software a la medida y automatización para empresas en Colombia.">
@@ -14,7 +14,8 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#202427">
 <link rel="icon" href="marca.svg?v=grafito1">
-<link rel="stylesheet" href="estilo.css?v=ejemplos2">
+<link rel="stylesheet" href="estilo.css?v=privacidad1">
+<script src="medicion.js" defer></script>
 <script src="sitio.js" defer></script>
 <script src="laboratorio.js?v=ejemplos2" defer></script>
 </head>
@@ -85,4 +86,10 @@
 <details><summary>Privacidad y contacto</summary><p>Juan Diego García Viedma gestiona las solicitudes de Viedma Tech. Usamos tu correo y el mensaje para atender tu solicitud y hacer seguimiento a la propuesta. Puedes solicitar acceso, corrección o eliminación escribiendo al correo indicado. No envíes documentos de identidad ni datos de terceros. Los archivos de las demos se procesan en memoria en tu navegador. Cierra la pestaña al terminar. Las descargas quedan en tu dispositivo. El sitio no incorpora rastreadores publicitarios. GitHub Pages presta el alojamiento y puede registrar datos técnicos de la visita.</p></details>
 </div></section></main>
 <footer><div class="ancho"><a class="logo" href="#inicio"><img src="marca.svg?v=grafito1" width="28" height="28" alt="">Viedma Tech</a><a href="https://www.instagram.com/viedmatech.co/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597361116586">Facebook</a><a href="https://www.linkedin.com/company/viedma-tech/">LinkedIn</a><a href="#inicio">Volver arriba ↑</a></div></footer>
+<div class="ancho datos"><a href="privacidad.html">Política de datos y cookies</a><button id="preferencias" type="button">Cambiar preferencias de cookies</button></div>
+<aside id="permiso" aria-label="Cookies de analítica" hidden>
+<strong>¿Nos permites medir el uso del sitio?</strong>
+<p><span id="actual"></span>Con tu permiso, Google Analytics usa cookies para medir visitas, origen, uso de demos y clics de contacto durante 180 días. Sin publicidad. Puedes rechazar o retirar el permiso al pie de la página. <a href="privacidad.html" target="_blank" rel="noopener">Datos y cookies</a></p>
+<div><button type="button" id="rechazar">Rechazar</button><button type="button" id="aceptar">Aceptar</button></div>
+</aside>
 </body></html>
