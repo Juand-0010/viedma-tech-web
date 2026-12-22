@@ -82,7 +82,7 @@
     const t=e.target.closest('button,a')
     if(!t||t.disabled)return
     if(Object.hasOwn(actions,t.id))event(actions[t.id])
-    if(t.matches('a[href^="mailto:"]'))event('clic_contacto')
+    if(t.matches('a[href^="mailto:"],a[href^="https://wa.me/"]'))event('clic_contacto')
     if(t.matches('a[href="#contacto"]'))event('abrir_contacto')
   },true)
   document.querySelector('#extraccion video')?.addEventListener('play',()=>event('demo_python'),{once:true})
