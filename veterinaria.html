@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Demo de gestión veterinaria | Viedma Tech</title>
+<meta name="description" content="Prueba la agenda de una veterinaria, recibe un paciente, consulta su ficha y registra un pago con datos de ejemplo.">
+<meta name="theme-color" content="#202427">
+<link rel="icon" href="marca.svg">
+<link rel="stylesheet" href="estilo.css?v=privacidad1">
+<link rel="stylesheet" href="veterinaria.css">
+<script src="veterinaria.js" defer></script>
+</head>
+<body>
+<header><nav class="ancho" aria-label="Principal">
+<a class="logo" href="./"><img src="marca.svg" width="38" height="38" alt="">Viedma Tech</a>
+<a class="back" href="./#demo">← Todas las demos</a>
+</nav></header>
+<main class="ancho">
+<section class="intro">
+<div><span class="eyebrow">DEMO INTERACTIVA</span>
+<h1>Un día en la veterinaria</h1>
+<p>Elige una mascota en la agenda. Registra su llegada, acompáñala durante la consulta y pasa a caja.</p></div>
+<img src="mascotas.svg" alt="" width="315" height="175">
+</section>
+<div class="tools"><span>Datos ficticios · Los cambios se borran al recargar.</span><button id="reset" type="button">↺ Reiniciar demo</button></div>
+<div class="desk">
+<section class="agenda" aria-labelledby="agendaTitle">
+<div class="agendaHead"><h2 id="agendaTitle">Agenda de hoy</h2><span id="count"></span></div>
+<div id="appointments"></div>
+<div class="bottom"><button id="walk" type="button">＋ Recibir sin cita</button></div>
+</section>
+<section class="patient" id="patient" aria-label="Atención de la mascota"></section>
+</div>
+<p class="sr" id="status" role="status"></p>
+<noscript>Activa JavaScript para probar esta demostración.</noscript>
+<section class="invite"><div><h2>¿Cómo funciona tu clínica?</h2><p>Podemos adaptar los turnos, los servicios y los comprobantes a tu equipo.</p></div><a class="contacto" href="mailto:viedmatech.co@gmail.com?subject=Me%20interesa%20la%20demo%20veterinaria">Hablar con Viedma Tech ↗</a></section>
+</main>
+<footer><div class="ancho"><a href="./">Viedma Tech</a><a href="privacidad.html">Datos y privacidad</a></div></footer>
+</body></html>
