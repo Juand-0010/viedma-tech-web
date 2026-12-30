@@ -31,3 +31,50 @@ label{display:block;font-size:14px;font-weight:600;margin-top:16px}select{displa
 @media(max-width:920px){.desk{grid-template-columns:1fr}.intro img{margin-right:0;width:28%}.invite{align-items:start;flex-direction:column}.intro p{font-size:16px}.slot{padding-block:12px}}
 @media(max-width:600px){main .intro{display:block;padding:26px 0 15px;position:relative}.intro>div{padding:0}.intro img{width:90px;position:absolute;top:40px;right:0}main h1{width:calc(100% - 86px);font-size:33px}.intro p{font-size:15px}.tools{font-size:12px;margin:12px 0;gap:6px}nav .back{font-size:12px}.agendaHead,.profile,.detail{padding:17px}.agendaHead span{font-size:12px}.slot{padding:12px 14px;gap:6px;grid-template-columns:45px 1fr auto;font-size:15px}.slot time,.slot small{font-size:13px}.badge{font-size:11px;padding:4px 6px}.steps{padding:18px 14px 0}.steps li{font-size:11px}.bottom{padding:5px 15px}.profile{gap:10px}.profile small,.profile>span:last-child{font-size:12px}.pet{width:42px;height:42px}.pet svg{width:30px;height:30px}.profile h2{font-size:21px}.line{font-size:14px}.invite{margin-top:24px}.desk{gap:15px}nav .logo{font-size:17px}nav .logo img{width:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.agendaHead{padding-block:16px 10px}.primary{border-radius:8px;background:var(--cobre);font-size:15px;padding:10px 16px;min-height:44px;font-weight:800;color:var(--ink)}
+.primary:hover:not(:disabled){background:#ffb589}
+.daybar,.bottom,.modify,.dialogHead,.confirm,.monthbar,.timeLabel,.cancelButtons{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.daybar{margin:0 17px 10px}.daybar button,.monthbar button,#close{font-size:24px;min-width:36px;min-height:38px;line-height:1.15;border-radius:7px}
+.daybar button:hover,.monthbar button:hover,#close:hover{background:#f0eee7}#pick{font-size:15px;color:#225c51;flex:1}
+.slot{grid-template-columns:53px minmax(0,1fr) auto;padding-block:13px}
+.slot time small{font-size:12px}.bottom span{font-size:13px;color:#545e58}.modify{padding-top:12px}.modify button,.cancelButtons button{font-size:14px;color:#225c51;padding-block:9px}
+.modify #cancel{color:#914227}.blank,.noRows{padding:32px;text-align:center}.noRows{border-top:1px solid var(--line);font-size:15px}
+html:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);border:0;border-radius:18px;background:#fffefa;max-width:calc(100% - 22px);max-height:94dvh;width:825px;padding:0;overscroll-behavior:contain;box-shadow:0 24px 90px #15181136}
+dialog::backdrop{background:#16232499}
+.dialogHead{padding:16px 24px;border-bottom:1px solid #d9ddd6}
+.dialogHead h2,#cancelBox h2{font-size:24px;margin:0;letter-spacing:-.7px;line-height:1.2}
+.bookingGrid{display:grid;grid-template-columns:.92fr 1.08fr}
+.calendar{padding:20px 22px;background:#f7f6f0;min-width:0}
+.monthbar select{font-size:15px;width:auto;margin:0;padding:6px 2px;background:none;border:0;text-transform:capitalize}
+.monthbar{gap:2px}.weekdays,#days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.weekdays{font-size:12px;font-weight:700;text-align:center;margin:16px 0 8px;color:#576460}
+#days button{position:relative;height:42px;font-size:15px;border-radius:8px;font-variant-numeric:tabular-nums}
+#days .today{box-shadow:inset 0 0 0 1px #206258}
+#days .booked:after{content:'';position:absolute;bottom:3px;width:5px;height:5px;left:calc(50% - 2.5px);border-radius:50%;background:#ed874e}
+#days button:disabled,.daybar button:disabled,.monthbar button:disabled{color:#a6aba7;cursor:default;font-weight:500}
+#days button:hover:not(:disabled),#hours button:hover:not(:disabled){background:#dbece6;color:#194239}
+#days [aria-pressed=true],#hours button[aria-pressed=true]{color:white;background:#20473f}
+.calendar small,#hint{margin-top:16px;font-size:13px;line-height:1.45}
+#fields{padding:21px 24px 18px;min-width:0}
+#fields label{margin:0 0 11px;min-width:0}
+#fields select{margin-top:4px;padding:9px 8px;font-weight:600;font-size:14px;height:41px;color:var(--ink);opacity:1}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.timeLabel{font-size:14px;font-weight:650;margin:14px 0 8px}
+#hours{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+#hours button{height:36px;line-height:1;border-radius:6px;border:1px solid #d6dbd7;font-size:14px}
+#hours button:disabled{color:#929a96;text-decoration:line-through;background:#f6f6f3;cursor:default;font-weight:500}
+.confirm{border-top:1px solid var(--line);padding:15px 24px;background:#fffefa;font-size:15px}
+.confirm button{flex:none}.confirm button:disabled{background:#efeee9;color:#737973;cursor:default}
+dialog.browse{width:405px}.browse .bookingGrid{display:block}#cancelBox{width:400px;padding:26px}#cancelBox p{font-size:16px;margin:16px 0}.cancelButtons .primary{color:var(--ink)}
+@media(max-width:740px){
+ dialog{width:450px;max-height:95dvh;border-radius:13px}
+ .dialogHead{padding:10px 15px;position:sticky;top:0;background:#fffefa;z-index:2}
+ .dialogHead h2{font-size:21px}.bookingGrid{display:block}.calendar{padding:12px 14px}
+ #days button{height:36px;font-size:14px}.weekdays{margin:8px 0 4px}.calendar small{margin-top:9px}
+ #fields{padding:16px}.confirm{padding:11px 14px;font-size:13px;position:sticky;bottom:0;z-index:2}.confirm small{font-size:12px}
+ .confirm .primary,.agendaHead .primary{font-size:14px;padding:10px}
+ .daybar{margin:0 8px 8px}#pick{font-size:14px}.slot{grid-template-columns:45px minmax(0,1fr) auto}.slot small{font-size:12px}#hours button{font-size:13px}
+ #fields select{font-size:16px}.bottom span{font-size:12px}
+}
+@media(max-width:370px){.confirm{display:block}.confirm .primary{width:100%;margin-top:7px;min-height:38px}.monthbar select{font-size:14px}#hours{gap:4px}.bottom button{font-size:13px}#pick{font-size:13px}.slot{padding-inline:10px}.slot .badge{font-size:10px}}

@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#202427">
 <link rel="icon" href="marca.svg">
 <link rel="stylesheet" href="estilo.css?v=privacidad1">
-<link rel="stylesheet" href="veterinaria.css">
-<script src="veterinaria.js?v=hojas" defer></script>
+<link rel="stylesheet" href="veterinaria.css?v=agenda1">
+<script src="veterinaria.js?v=agenda1" defer></script>
 </head>
 <body>
 <header><nav class="ancho" aria-label="Principal">
@@ -22,19 +22,44 @@
 <section class="intro">
 <div><span class="eyebrow">DEMO INTERACTIVA</span>
 <h1>Un día en la veterinaria</h1>
-<p>Elige una mascota en la agenda. Registra su llegada, acompáñala durante la consulta y pasa a caja.</p></div>
+<p>Crea una cita o elige una mascota de la agenda. Registra su llegada y acompáñala hasta el pago.</p></div>
 <img src="mascotas.svg" alt="" width="315" height="175">
 </section>
 <div class="tools"><span>Datos ficticios · Los cambios se borran al recargar.</span><button id="reset" type="button">↺ Reiniciar demo</button></div>
 <div class="desk">
 <section class="agenda" aria-labelledby="agendaTitle">
-<div class="agendaHead"><h2 id="agendaTitle">Agenda de hoy</h2><span id="count"></span></div>
+<div class="agendaHead"><h2 id="agendaTitle">Agenda</h2><button id="create" class="primary" type="button">＋ Crear cita</button></div>
+<div class="daybar">
+<button id="prev" aria-label="Día anterior">‹</button>
+<button id="pick" aria-label="Elegir fecha de la agenda"></button>
+<button id="after" aria-label="Día siguiente">›</button>
+</div>
 <div id="appointments"></div>
-<div class="bottom"><button id="walk" type="button">＋ Recibir sin cita</button></div>
+<div class="bottom"><button id="walk" type="button">＋ Recibir sin cita</button><span id="count"></span></div>
 </section>
 <section class="patient" id="patient" aria-label="Atención de la mascota"></section>
 </div>
 <p class="sr" id="status" role="status"></p>
+<dialog id="booking" aria-labelledby="bookingTitle">
+<div class="dialogHead"><h2 id="bookingTitle">Crear cita</h2><button id="close" aria-label="Cerrar">×</button></div>
+<div class="bookingGrid">
+<section class="calendar" aria-label="Elegir fecha">
+<div class="monthbar"><button id="earlier" aria-label="Mes anterior">‹</button><select id="month" aria-label="Mes"></select><select id="year" aria-label="Año"></select><button id="later" aria-label="Mes siguiente">›</button></div>
+<div class="weekdays" aria-hidden="true"><span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span></div>
+<div id="days"></div>
+<small>De lunes a sábado · Domingos cerrado.</small>
+</section>
+<section id="fields" aria-label="Detalles de la cita">
+<label>Mascota y responsable<select id="pet"></select></label>
+<div class="pair"><label>Servicio<select id="service"></select></label><label>Duración<select id="duration"></select></label></div>
+<label id="staffLabel"><span>Profesional</span><select id="staff"></select></label>
+<div class="timeLabel">Hora de inicio <small>08:00 a 15:00</small></div>
+<div id="hours" aria-label="Horarios"></div><small id="hint"></small>
+</section>
+</div>
+<div class="confirm" id="confirm"><div id="summary" aria-live="polite"></div><button type="button" id="save" class="primary">Guardar cita</button></div>
+</dialog>
+<dialog id="cancelBox" aria-labelledby="cancelTitle"><h2 id="cancelTitle">¿Cancelar esta cita?</h2><p id="cancelInfo"></p><div class="cancelButtons"><button id="keep">Conservar</button><button class="primary" id="remove">Sí, cancelar</button></div></dialog>
 <noscript>Activa JavaScript para probar esta demostración.</noscript>
 <section class="invite"><div><h2>¿Cómo funciona tu clínica?</h2><p>Podemos adaptar los turnos, los servicios y los comprobantes a tu equipo.</p></div><a class="contacto" href="mailto:viedmatech.co@gmail.com?subject=Me%20interesa%20la%20demo%20veterinaria">Hablar con Viedma Tech ↗</a></section>
 </main>
