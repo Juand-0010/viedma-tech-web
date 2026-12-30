@@ -58,3 +58,10 @@ byId('patient').onclick=e=>{
 };
 byId('reset').onclick=()=>{reset();byId('status').textContent='Demostración reiniciada'};
 reset();
+if(window.parent!==window){
+ document.querySelectorAll('a[href="./"]').forEach(link=>link.addEventListener('click',event=>{
+   if(event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
+   event.preventDefault();
+   window.parent.postMessage('vt-inicio',location.protocol==='file:'?'*':location.origin);
+ }));
+}
