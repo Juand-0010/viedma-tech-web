@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#202427">
 <link rel="icon" href="marca.svg">
 <link rel="stylesheet" href="estilo.css?v=privacidad1">
-<link rel="stylesheet" href="veterinaria.css?v=agenda1">
-<script src="veterinaria.js?v=agenda1" defer></script>
+<link rel="stylesheet" href="veterinaria.css?v=agenda2">
+<script src="veterinaria.js?v=agenda2" defer></script>
 </head>
 <body>
 <header><nav class="ancho" aria-label="Principal">
@@ -50,7 +50,12 @@
 <small>De lunes a sábado · Domingos cerrado.</small>
 </section>
 <section id="fields" aria-label="Detalles de la cita">
-<label>Mascota y responsable<select id="pet"></select></label>
+<div class="petSearch">
+<label for="pet">Mascota y responsable</label>
+<input id="pet" type="search" autocomplete="off" placeholder="Mascota, responsable o cédula" aria-describedby="petInfo">
+<small id="petInfo" role="status"></small>
+<div id="petMatches"></div>
+</div>
 <div class="pair"><label>Servicio<select id="service"></select></label><label>Duración<select id="duration"></select></label></div>
 <label id="staffLabel"><span>Profesional</span><select id="staff"></select></label>
 <div class="timeLabel">Hora de inicio <small>08:00 a 15:00</small></div>
